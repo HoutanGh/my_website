@@ -6,9 +6,9 @@ export const books = [
     comments: [
       {
         date: "2026-11-16",
-        text: `“It may be a great advance in knowledge not to believe in witches: there is no moral advance in not executing them when you do not think they are there.”
+        text: `I’ve always thought there’s no real moral high ground in feeling superior to people in the past, even when they did abhorrent things. If you’d been born in their time, you’d have supported the same things. Lewis makes a similar point about witches. There’s no moral superiority in not executing witches today if you don’t actually believe in them. Back then, people genuinely believed that some humans were the devil incarnate and were out to destroy humanity.
 
-— Book I, Chapter 2, “Some Objections”`,
+I think some accusers probably took advantage of that belief. They might never have believed the people they accused were witches. Maybe they just wanted them dead. I can see a pattern in Lewis’s thinking here. He tends to avoid that grey area. Maybe he does that consciously, and maybe he goes into it in more depth elsewhere.`,
       },
       {
         date: "2026-11-20",
