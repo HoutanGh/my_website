@@ -1,6 +1,19 @@
 export const books = [
   {
     status: "CURRENT",
+    title: "From Third World to First",
+    author: "Lee Kuan Yew",
+    comments: [
+      {
+        date: "2026-11-29",
+        text: `A civilised society feels like the natural order of things when you grow up in one. That’s what I keep coming back to in Lee’s account of national service in Singapore. Recruits could count on a job when they moved into the reserves. MPs and community leaders came to see them off, and schools, families and employers helped out. I can see why it would matter to a recruit to see their own teachers or parents behind them. I liked the scholarships to study abroad for a similar reason. The students got an opportunity and committed to eight years of service after graduation.
+
+I also keep thinking about Lee’s emphasis on impartiality across race and religion. You can have strong disagreements with someone’s religion and still hold everyone to the same standard. If two people do the same thing, why should one be treated worse because they’re Muslim?`,
+      },
+    ],
+  },
+  {
+    status: "CURRENT",
     title: "Mere Christianity",
     author: "C. S. Lewis",
     comments: [
