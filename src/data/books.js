@@ -6,9 +6,17 @@ export const books = [
     comments: [
       {
         date: "2026-11-29",
-        text: `A civilised society feels like the natural order of things when you grow up in one. That’s what I keep coming back to in Lee’s account of national service in Singapore. Recruits could count on a job when they moved into the reserves. MPs and community leaders came to see them off, and schools, families and employers helped out. I can see why it would matter to a recruit to see their own teachers or parents behind them. I liked the scholarships to study abroad for a similar reason. The students got an opportunity and committed to eight years of service after graduation.
+        text: `The key, key takeaway is that our current civilized society is not the natural order of things. People take that for granted.
 
-I also keep thinking about Lee’s emphasis on impartiality across race and religion. You can have strong disagreements with someone’s religion and still hold everyone to the same standard. If two people do the same thing, why should one be treated worse because they’re Muslim?`,
+One of the ways Lee Kuan Yew encouraged people to join military service was that they were guaranteed jobs in the government, statutory boards or the private sector when they fully left full-time service to go into the reserves, which is a good idea.
+
+He held quite notable send-off ceremonies with MPs, ministers and community leaders. They’d make short speeches, probably to encourage the soldiers, and he said the whole resistance to soldiering slowly died down.
+
+There’s a real emphasis on treating people impartially, regardless of race or religion. I think this is an important thing for what’s happening in Europe currently and even in a post-Islamic-regime Iran, where hatred towards Muslims must not lead to bias. They must not be treated unfairly for the same actions as others. They should not be condemned for just being Muslim. While people could argue there’s some level of justification on the grounds that the religion itself has inherent issues, you should hate the sin, not the sinner. And the person should be treated equally and fairly.
+
+Another note is that they included the whole society in the defense activities. So school principals, teachers, parents, employers, and community leaders were brought in for supporting work. Maybe that would be good if students saw their teachers or their parents supporting them. I think that would keep up morale quite a lot.
+
+They also had high-end scholarships where they sent their best students to Oxbridge, with the caveat that they had to serve for eight years post-graduation. They were able to go to America too. That seems like a good idea as well.`,
       },
     ],
   },
