@@ -6,17 +6,20 @@ export const books = [
     comments: [
       {
         date: "2026-11-16",
-        heading: "Is conscience the voice of God?",
+        text: `“It may be a great advance in knowledge not to believe in witches: there is no moral advance in not executing them when you do not think they are there.”
+
+— Book I, Chapter 2, “Some Objections”`,
+      },
+      {
+        date: "2026-11-20",
         text: "I like Lewis’s idea that the voice in your head telling you to be good is actually God. The caveat is that some people, like psychopaths, seem not to have that voice, which opens up another discussion. I don’t think Lewis would be naive enough to miss that, but he doesn’t really get into it at the start of the book.",
       },
       {
-        date: "2026-11-22",
-        heading: "Why would God give us free will?",
+        date: "2026-11-24",
         text: "Lewis really tries to address the core principles of Christianity. For example, why would God give us free will? People have been answering that question since the dawn of time. Even Augustine addressed it in the fourth century AD. For good to be good, it has to be freely chosen. We need free will to combat evil, including our own evil thoughts, and what comes out of that battle is good.",
       },
       {
         date: "2026-11-28",
-        heading: "Pride",
         text: `Lewis gives a pretty good perspective on pride. He almost makes it feel like if you even have to ask yourself whether you’re proud, you probably are. It’s a sin that feeds and grows, and even when you think you’ve addressed it, you probably haven’t.
 
 Maybe the only real solution is through Christ. I’m not sure. I definitely do have pride. Sometimes I pride myself on how humble I come across, which is insane, to be fair.

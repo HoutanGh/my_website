@@ -270,9 +270,6 @@ function ReadingList() {
                   ref={commentContentRef}
                   key={`${activeBook.title}-${activeCommentIndex}`}
                 >
-                  {activeComment.heading ? (
-                    <strong className="book-comment-heading">{activeComment.heading}</strong>
-                  ) : null}
                   {activeComment.text}
                 </span>
               </p>
