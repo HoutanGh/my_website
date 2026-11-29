@@ -14,8 +14,12 @@ const commentDate = new Intl.DateTimeFormat("en-GB", {
   year: "numeric",
 });
 
-function datedComments(book) {
-  return [...(book.comments ?? [])].sort((a, b) => a.date.localeCompare(b.date));
+function orderedComments(book) {
+  const comments = book.comments ?? [];
+  return [
+    ...comments.filter(({ date }) => date).sort((a, b) => a.date.localeCompare(b.date)),
+    ...comments.filter(({ date }) => !date),
+  ];
 }
 
 function formatCommentDate(date) {
@@ -38,7 +42,10 @@ function ReadingList() {
   const [commentHeight, setCommentHeight] = useState(0);
 
   const activeBook = activeBookIndex === null ? null : books[activeBookIndex];
-  const comments = activeBook ? datedComments(activeBook) : [];
+  const comments = activeBook ? orderedComments(activeBook) : [];
+  const hasUndatedComments = comments.some(({ date }) => !date);
+  const previousCommentLabel = hasUndatedComments ? "Previous comment" : "Older comment";
+  const nextCommentLabel = hasUndatedComments ? "Next comment" : "Newer comment";
   const activeCommentIndex = commentIndexByBook[activeBookIndex] ?? 0;
   const activeComment = comments[activeCommentIndex] ?? null;
 
@@ -225,11 +232,11 @@ function ReadingList() {
                   <span className="book-comment-index">
                     {activeCommentIndex + 1} / {comments.length}
                   </span>
-                  <div className="book-comment-arrows" aria-label="Browse dated comments">
+                  <div className="book-comment-arrows" aria-label="Browse comments">
                     <button
                       type="button"
-                      aria-label="Older comment"
-                      title="Older comment"
+                      aria-label={previousCommentLabel}
+                      title={previousCommentLabel}
                       tabIndex={isCommentOpen ? 0 : -1}
                       disabled={activeCommentIndex === 0}
                       onClick={() => moveComment(-1)}
@@ -238,8 +245,8 @@ function ReadingList() {
                     </button>
                     <button
                       type="button"
-                      aria-label="Newer comment"
-                      title="Newer comment"
+                      aria-label={nextCommentLabel}
+                      title={nextCommentLabel}
                       tabIndex={isCommentOpen ? 0 : -1}
                       disabled={activeCommentIndex === comments.length - 1}
                       onClick={() => moveComment(1)}
@@ -248,9 +255,11 @@ function ReadingList() {
                     </button>
                   </div>
                 </div>
-                <time className="book-comment-date" dateTime={activeComment.date}>
-                  {formatCommentDate(activeComment.date)}
-                </time>
+                {activeComment.date ? (
+                  <time className="book-comment-date" dateTime={activeComment.date}>
+                    {formatCommentDate(activeComment.date)}
+                  </time>
+                ) : null}
               </div>
               <p
                 className="book-comment-copy"
@@ -259,8 +268,11 @@ function ReadingList() {
                 <span
                   className="book-comment-copy-inner"
                   ref={commentContentRef}
-                  key={`${activeBook.title}-${activeComment.date}-${activeCommentIndex}`}
+                  key={`${activeBook.title}-${activeCommentIndex}`}
                 >
+                  {activeComment.heading ? (
+                    <strong className="book-comment-heading">{activeComment.heading}</strong>
+                  ) : null}
                   {activeComment.text}
                 </span>
               </p>

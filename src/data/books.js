@@ -1,6 +1,33 @@
 export const books = [
   {
     status: "CURRENT",
+    title: "Mere Christianity",
+    author: "C. S. Lewis",
+    comments: [
+      {
+        date: "2026-11-16",
+        text: "Started reading.",
+      },
+      {
+        heading: "Is conscience the voice of God?",
+        text: "I like Lewis’s idea that the voice in your head telling you to be good is actually God. The caveat is that some people, like psychopaths, seem not to have that voice, which opens up another discussion. I don’t think Lewis would be naive enough to miss that, but he doesn’t really get into it at the start of the book.",
+      },
+      {
+        heading: "Why would God give us free will?",
+        text: "Lewis really tries to address the core principles of Christianity. For example, why would God give us free will? People have been answering that question since the dawn of time. Even Augustine addressed it in the fourth century AD. For good to be good, it has to be freely chosen. We need free will to combat evil, including our own evil thoughts, and what comes out of that battle is good.",
+      },
+      {
+        heading: "Pride",
+        text: `Lewis gives a pretty good perspective on pride. He almost makes it feel like if you even have to ask yourself whether you’re proud, you probably are. It’s a sin that feeds and grows, and even when you think you’ve addressed it, you probably haven’t.
+
+Maybe the only real solution is through Christ. I’m not sure. I definitely do have pride. Sometimes I pride myself on how humble I come across, which is insane, to be fair.
+
+Religious people definitely do sometimes feed on that. I think it’s one of the things you have to take into consideration when meeting people and choosing what kind of religious group to be part of. That’s one of the reasons I want to see what kind of people there are at a church before I decide to keep going. But then, is it prideful to think I can judge them? Who knows?`,
+      },
+    ],
+  },
+  {
+    status: "CURRENT",
     title: "East of Eden",
     author: "John Steinbeck",
     comments: [

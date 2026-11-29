@@ -972,6 +972,12 @@ main > .page-width > .section:first-child {
   animation: book-comment-in .18s ease;
 }
 
+.book-comment-heading {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--ink);
+}
+
 @keyframes book-comment-in {
   from { opacity: 0; }
   to { opacity: 1; }
