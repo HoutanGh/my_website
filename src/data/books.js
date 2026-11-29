@@ -6,17 +6,16 @@ export const books = [
     comments: [
       {
         date: "2026-11-16",
-        text: "Started reading.",
-      },
-      {
         heading: "Is conscience the voice of God?",
         text: "I like Lewis’s idea that the voice in your head telling you to be good is actually God. The caveat is that some people, like psychopaths, seem not to have that voice, which opens up another discussion. I don’t think Lewis would be naive enough to miss that, but he doesn’t really get into it at the start of the book.",
       },
       {
+        date: "2026-11-22",
         heading: "Why would God give us free will?",
         text: "Lewis really tries to address the core principles of Christianity. For example, why would God give us free will? People have been answering that question since the dawn of time. Even Augustine addressed it in the fourth century AD. For good to be good, it has to be freely chosen. We need free will to combat evil, including our own evil thoughts, and what comes out of that battle is good.",
       },
       {
+        date: "2026-11-28",
         heading: "Pride",
         text: `Lewis gives a pretty good perspective on pride. He almost makes it feel like if you even have to ask yourself whether you’re proud, you probably are. It’s a sin that feeds and grows, and even when you think you’ve addressed it, you probably haven’t.
 
