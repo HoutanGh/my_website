@@ -6,7 +6,7 @@ export const books = [
     comments: [
       {
         date: "2026-11-29",
-        text: `The key, key takeaway is that our current civilized society is not the natural order of things. People take that for granted.
+        text: `The key, key takeaway is that our current civilised society is not the natural order of things. People take that for granted.
 
 One of the ways Lee Kuan Yew encouraged people to join military service was that they were guaranteed jobs in the government, statutory boards or the private sector when they fully left full-time service to go into the reserves, which is a good idea.
 
@@ -14,7 +14,7 @@ He held quite notable send-off ceremonies with MPs, ministers and community lead
 
 There’s a real emphasis on treating people impartially, regardless of race or religion. I think this is an important thing for what’s happening in Europe currently and even in a post-Islamic-regime Iran, where hatred towards Muslims must not lead to bias. They must not be treated unfairly for the same actions as others. They should not be condemned for just being Muslim. While people could argue there’s some level of justification on the grounds that the religion itself has inherent issues, you should hate the sin, not the sinner. And the person should be treated equally and fairly.
 
-Another note is that they included the whole society in the defense activities. So school principals, teachers, parents, employers, and community leaders were brought in for supporting work. Maybe that would be good if students saw their teachers or their parents supporting them. I think that would keep up morale quite a lot.
+Another note is that they included the whole society in the defence activities. So school principals, teachers, parents, employers, and community leaders were brought in for supporting work. Maybe that would be good if students saw their teachers or their parents supporting them. I think that would keep up morale quite a lot.
 
 They also had high-end scholarships where they sent their best students to Oxbridge, with the caveat that they had to serve for eight years post-graduation. They were able to go to America too. That seems like a good idea as well.`,
       },
