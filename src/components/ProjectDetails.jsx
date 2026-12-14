@@ -73,7 +73,7 @@ function ProjectDetails({ item, area }) {
               tabIndex={scrollState.hasOverflow ? 0 : undefined}
             >
               <p>{item.overview}</p>
-              {isProject ? <p>{item.contribution}</p> : null}
+              {item.contribution ? <p>{item.contribution}</p> : null}
             </div>
           </div>
         ) : null}

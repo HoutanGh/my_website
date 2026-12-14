@@ -3,6 +3,18 @@ export const work = [
     id: "aviva",
     title: "Aviva",
     role: "Technical Business Analyst · Cybersecurity",
+    overview:
+      "Working at the intersection of frontier AI and cybersecurity, collaborating with Principal AI Engineers and offensive and defensive security teams to evaluate emerging AI capabilities across Application Security, Technical Assurance and Threat Hunting.",
+    contribution:
+      "Shaping the proof of concept through use case development, technical requirements, AI governance and risk assessment. Also contributing to Aviva’s strategic transition to the NIST Cybersecurity Framework through business case development and project initiation.",
+    keywords: [
+      "Frontier AI",
+      "Cybersecurity",
+      "AI Governance",
+      "Technical Assurance",
+      "NIST",
+      "Business Analysis",
+    ],
     period: "Nov 2026—present",
   },
   {
