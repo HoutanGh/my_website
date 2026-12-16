@@ -21,10 +21,11 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="muted">Kanhwa · Last updated 9 December 2026</p>
+  <p class="muted">Kanhwa · Last updated 16 December 2026</p>
 
   <p class="summary"><strong>In short:</strong> the app does not collect any personal data. What you read and translate
-  stays on your iPhone. There are no accounts, no ads, no analytics and no tracking.</p>
+  stays on your iPhone, except that Kanhwa Pro+ sends each page it translates to be translated in the cloud, where
+  nothing keeps it. There are no accounts, no ads, no analytics and no tracking.</p>
 
   <h2>Who makes the app</h2>
   <p>Kanhwa is made by an independent developer (HoutanGh). You can reach me at
@@ -36,7 +37,7 @@
     <li>the chapters and pictures you add, and their translations;</li>
     <li>your reading position and reading history;</li>
     <li>your settings, such as translation languages;</li>
-    <li>which chapters you have translated, for your 2 free chapters and Kanhwa Pro.</li>
+    <li>which chapters you have translated, for your free chapters, Kanhwa Pro and Pro+'s 300 chapters a month.</li>
   </ul>
   <p>None of this is sent to me or to anyone else. Saved chapter pages are kept out of iCloud and computer backups, so
   they stay only on this iPhone.</p>
@@ -50,9 +51,24 @@
     it is this app, using its name and version.</li>
     <li><strong>Safari's Read in app.</strong> When you choose Share → Read in app in Safari, the page you are viewing is
     passed to the app on your iPhone. Nothing is sent to me.</li>
-    <li><strong>Translation.</strong> Text recognition and translation run on your iPhone using Apple's built-in
-    technology. iOS may download translation languages from Apple the first time you use them; Apple's privacy policy
-    covers that.</li>
+    <li><strong>Translation on your iPhone.</strong> With your free Apple chapters and Kanhwa Pro, text recognition
+    and translation run on your iPhone using Apple's built-in technology and models built into Kanhwa. iOS may download
+    translation languages from Apple the first time you use them, and Better reading, if you choose Download in
+    Settings, comes from Apple as part of the app; Apple's privacy policy covers that.</li>
+    <li><strong>Translation with Pro+.</strong> Only after you agree when the app asks "Translate with Pro+?", each
+    page Pro+ translates is sent, with the text the app found on it, to Kanhwa's relay, a small service I run on
+    Cloudflare. The relay passes it to DeepInfra, which runs the DeepSeek AI model that translates it, and the
+    translation comes straight back to your iPhone. Neither the relay nor DeepInfra stores the page, its text or the
+    translation, and DeepInfra does not use them for training. Cloudflare receives your IP address to deliver the
+    request, as any internet service does; the relay's request logs are turned off, and the relay never passes your
+    IP address on.</li>
+    <li><strong>Checks on each Pro+ page.</strong> Each page carries Apple's App Attest signature, which shows it
+    comes from the real Kanhwa app on a real iPhone, and, while you have Pro+, Apple's signed record of your
+    subscription. The relay checks both and keeps neither. It keeps only two running totals of this month's
+    translation costs, one for all pages and one for free chapters, and, for up to 7 days, a log line for each page
+    with the model, languages, page number, whether it was a Pro+ or free chapter, how many text areas it had, the
+    cost and the time: no text, picture, IP address or anything that identifies you. You
+    can turn Pro+ off in Settings at any time; Apple's translation then runs on your iPhone.</li>
     <li><strong>Purchases.</strong> If you subscribe, Apple processes the payment and tells the app whether your
     subscription is active. I never receive your payment details.</li>
     <li><strong>Discord.</strong> The Discord link in Settings opens Kanhwa's Discord server in the Discord app or your
@@ -70,14 +86,16 @@
   <ul>
     <li>It has no accounts or sign-in.</li>
     <li>It shows no ads and contains no advertising, analytics or tracking code from other companies.</li>
-    <li>It does not sell or share your information, because it does not collect any.</li>
+    <li>It does not sell or share your information, because it does not collect any. Pro+ pages go to DeepInfra
+    only to be translated.</li>
   </ul>
 
   <h2>Deleting your data</h2>
   <p>You can delete any chapter in the app: long-press it in the Library and choose Delete from library. Deleting the
-  app removes everything it stored on your iPhone except a small record of your 2 free chapters, which iOS keeps in
-  the iPhone's keychain so that reinstalling the app doesn't give you 2 new free chapters. It holds only a code for
-  each of the two chapters, not their links or pages, and it stays on this iPhone. Your own pictures in Photos or Files are not
+  app removes everything it stored on your iPhone except a small record of your free chapters and of this month's Pro+
+  chapters, which iOS keeps in the iPhone's keychain so that reinstalling the app doesn't give you new free chapters
+  or restart Pro+'s 300 chapters a month. It holds only a code for each chapter and the month, not their links or
+  pages, and it stays on this iPhone. Your own pictures in Photos or Files are not
   affected.</p>
 
   <h2>Children</h2>
