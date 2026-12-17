@@ -45,7 +45,9 @@ The other thing was the currency board. It’s actually amazing that Lee had the
 
 I think that’s going to be a massive factor for Iran. If I’m ever in a position to push for a currency board there, I think I will.
 
-Another thing I noticed was how strict they were about which banks they’d let operate in Singapore. If they had doubts about a bank, they’d refuse it a licence, even if it had some pretty influential people backing it.`,
+Another thing I noticed was how strict they were about which banks they’d let operate in Singapore. If they had doubts about a bank, they’d refuse it a licence, even if it had some pretty influential people backing it.
+
+As Lee puts it, Hong Kong had the backing of the British flag and the Bank of England. Singapore didn’t, which is a big part of why they were so strict. So Hong Kong could afford to be more permissive when it came to letting banks introduce new financial products.`,
       },
     ],
   },
