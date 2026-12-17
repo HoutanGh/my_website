@@ -1,6 +1,21 @@
 export const books = [
   {
     status: "CURRENT",
+    title: "Metamorphosis",
+    author: "Franz Kafka",
+    comments: [
+      {
+        date: "2026-12-17",
+        text: `I read the first bit of this today. I don’t know, maybe it’s about how reluctant we are to let other people in and let them help us. And sometimes by the time we do, it’s too late.
+
+Or maybe we’re just too scared to show people who we really are. When Gregor Samsa finally opens the door, even his parents are terrified of him. His father pushes him back into his room.
+
+Maybe you have to be open with other people to come to terms with who you really are. I wonder if that ties in with confession in Christianity. You can be completely open with a priest, no matter what you’ve done. Maybe that helped the psyche quite a bit.`,
+      },
+    ],
+  },
+  {
+    status: "CURRENT",
     title: "From Third World to First",
     author: "Lee Kuan Yew",
     comments: [
