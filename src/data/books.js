@@ -33,6 +33,16 @@ Another note is that they included the whole society in the defence activities. 
 
 They also had high-end scholarships where they sent their best students to Oxbridge, with the caveat that they had to serve for eight years post-graduation. They were able to go to America too. That seems like a good idea as well.`,
       },
+      {
+        date: "2026-12-17",
+        text: `Lee was talking about how bringing Singapore into the financial markets would create a 24-hour market. The banks in Singapore could take over just before San Francisco closed and hand over to Zurich when it opened.
+
+I wonder how that would work nowadays. You can trade US shares 23 hours a day, five days a week now, which is crazy. So I guess the situation would be a bit different for Iran. I do wonder how you could integrate Iran into all of this.
+
+The other thing was the currency board. It’s actually amazing that Lee had the foresight to impose that sort of financial discipline on himself. He didn’t want to set up a central bank that could just keep printing money whenever the government was short and risk driving up inflation. With the currency board, every dollar they issued had to be backed by the equivalent in foreign reserves.
+
+I think that’s going to be a massive factor for Iran. If I’m ever in a position to push for a currency board there, I think I will.`,
+      },
     ],
   },
   {
