@@ -37,35 +37,6 @@ They also had high-end scholarships where they sent their best students to Oxbri
   },
   {
     status: "CURRENT",
-    title: "Mere Christianity",
-    author: "C. S. Lewis",
-    comments: [
-      {
-        date: "2026-11-16",
-        text: `I’ve always thought there’s no real moral high ground in feeling superior to people in the past, even when they did abhorrent things. If you’d been born in their time, you’d have supported the same things. Lewis makes a similar point about witches. There’s no moral superiority in not executing witches today if you don’t actually believe in them. Back then, people genuinely believed that some humans were the devil incarnate and were out to destroy humanity.
-
-I think some accusers probably took advantage of that belief. They might never have believed the people they accused were witches. Maybe they just wanted them dead. I can see a pattern in Lewis’s thinking here. He tends to avoid that grey area. Maybe he does that consciously, and maybe he goes into it in more depth elsewhere.`,
-      },
-      {
-        date: "2026-11-20",
-        text: "I like Lewis’s idea that the voice in your head telling you to be good is actually God. The caveat is that some people, like psychopaths, seem not to have that voice, which opens up another discussion. I don’t think Lewis would be naive enough to miss that, but he doesn’t really get into it at the start of the book.",
-      },
-      {
-        date: "2026-11-24",
-        text: "Lewis really tries to address the core principles of Christianity. For example, why would God give us free will? People have been answering that question since the dawn of time. Even Augustine addressed it in the fourth century AD. For good to be good, it has to be freely chosen. We need free will to combat evil, including our own evil thoughts, and what comes out of that battle is good.",
-      },
-      {
-        date: "2026-11-28",
-        text: `Lewis gives a pretty good perspective on pride. He almost makes it feel like if you even have to ask yourself whether you’re proud, you probably are. It’s a sin that feeds and grows, and even when you think you’ve addressed it, you probably haven’t.
-
-Maybe the only real solution is through Christ. I’m not sure. I definitely do have pride. Sometimes I pride myself on how humble I come across, which is insane, to be fair.
-
-Religious people definitely do sometimes feed on that. I think it’s one of the things you have to take into consideration when meeting people and choosing what kind of religious group to be part of. That’s one of the reasons I want to see what kind of people there are at a church before I decide to keep going. But then, is it prideful to think I can judge them? Who knows?`,
-      },
-    ],
-  },
-  {
-    status: "CURRENT",
     title: "East of Eden",
     author: "John Steinbeck",
     comments: [
@@ -104,7 +75,7 @@ And yet I still fall for Cathy’s tricks. Even when I know she’s faking it, I
     ],
   },
   {
-    status: "LISTENING",
+    status: "CURRENT",
     title: "Bible",
     author: "—",
     comments: [
@@ -140,6 +111,35 @@ And yet I still fall for Cathy’s tricks. Even when I know she’s faking it, I
       {
         date: "2026-08-01",
         text: "Barely started.",
+      },
+    ],
+  },
+  {
+    status: "READ",
+    title: "Mere Christianity",
+    author: "C. S. Lewis",
+    comments: [
+      {
+        date: "2026-11-16",
+        text: `I’ve always thought there’s no real moral high ground in feeling superior to people in the past, even when they did abhorrent things. If you’d been born in their time, you’d have supported the same things. Lewis makes a similar point about witches. There’s no moral superiority in not executing witches today if you don’t actually believe in them. Back then, people genuinely believed that some humans were the devil incarnate and were out to destroy humanity.
+
+I think some accusers probably took advantage of that belief. They might never have believed the people they accused were witches. Maybe they just wanted them dead. I can see a pattern in Lewis’s thinking here. He tends to avoid that grey area. Maybe he does that consciously, and maybe he goes into it in more depth elsewhere.`,
+      },
+      {
+        date: "2026-11-20",
+        text: "I like Lewis’s idea that the voice in your head telling you to be good is actually God. The caveat is that some people, like psychopaths, seem not to have that voice, which opens up another discussion. I don’t think Lewis would be naive enough to miss that, but he doesn’t really get into it at the start of the book.",
+      },
+      {
+        date: "2026-11-24",
+        text: "Lewis really tries to address the core principles of Christianity. For example, why would God give us free will? People have been answering that question since the dawn of time. Even Augustine addressed it in the fourth century AD. For good to be good, it has to be freely chosen. We need free will to combat evil, including our own evil thoughts, and what comes out of that battle is good.",
+      },
+      {
+        date: "2026-11-28",
+        text: `Lewis gives a pretty good perspective on pride. He almost makes it feel like if you even have to ask yourself whether you’re proud, you probably are. It’s a sin that feeds and grows, and even when you think you’ve addressed it, you probably haven’t.
+
+Maybe the only real solution is through Christ. I’m not sure. I definitely do have pride. Sometimes I pride myself on how humble I come across, which is insane, to be fair.
+
+Religious people definitely do sometimes feed on that. I think it’s one of the things you have to take into consideration when meeting people and choosing what kind of religious group to be part of. That’s one of the reasons I want to see what kind of people there are at a church before I decide to keep going. But then, is it prideful to think I can judge them? Who knows?`,
       },
     ],
   },
