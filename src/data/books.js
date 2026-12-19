@@ -12,6 +12,10 @@ Or maybe we’re just too scared to show people who we really are. When Gregor S
 
 Maybe you have to be open with other people to come to terms with who you really are. I wonder if that ties in with confession in Christianity. You can be completely open with a priest, no matter what you’ve done. Maybe that helped the psyche quite a bit.`,
       },
+      {
+        date: "2026-12-19",
+        text: "I think this is about depression.",
+      },
     ],
   },
   {
