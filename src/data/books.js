@@ -44,6 +44,10 @@ Lee also persuaded Singapore’s banks to stop keeping hidden reserves and start
     author: "John Steinbeck",
     comments: [
       {
+        date: "2026-12-22",
+        text: "I was worried this book might get a bit depressing, and it still might. But Part Three, Chapter 24, Section 2 was one of the best things I’ve read in a while. It was almost as if I was there in the room with them, getting just as excited as they were.",
+      },
+      {
         date: "2026-11-12",
         text: `I’m already forgetting some of the earlier characters, even though I know they’ll tie into the story somehow. I’m quite excited to see how it all comes together. Steinbeck can fit someone’s entire life into a few pages and keep me gripped the whole time. By the end of those pages, I feel like I know what kind of person they are.
 
