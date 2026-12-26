@@ -2,18 +2,18 @@ export const projects = [
   {
     id: "trading",
     title: "my-trading-platform",
-    short: "Stocks, fast order entry and breakout automation.",
+    short: "A Mac app that places my stock trades and manages the exits.",
     overview:
-      "A personal stock-trading platform I actively use for short- and longer-term positions. It combines rapid order entry, live market data, breakout detection and automation, protective orders, broker reconciliation and P&L tracking through Interactive Brokers.",
+      "A Mac app for swing and breakout trades in US stocks through Interactive Brokers. It sits beside the broker's own software, which keeps the charts, while mine shows what a trade could lose or make, places the order and gives it stops and targets as it fills. It can also use Claude to turn trade calls posted in Discord into a ready ticket. I rebuilt it from scratch in December 2026 and am proving it in paper trading before using it with real money.",
     contribution:
-      "The central design challenge is coordinating asynchronous market data, order submission and broker callbacks across a reliable end-to-end lifecycle—handling race conditions, state reconciliation, failures and recovery without losing track of live orders.",
-    stack: "Python · FastAPI · React · Postgres · IBKR",
-    status: "LIVE · BUILDING",
-    statusTone: "green",
+      "The first version had grown to 110,000 lines of Python. I listed its 637 behaviours, redesigned it around how the broker actually behaves, and replaced it with an engine a fifth of the size. The engine compares the orders that should be at the broker with the ones that are and corrects only the difference, so it recovers after a restart or a lost connection. All 70 test scenarios pass against a simulated broker, and most have now passed on a paper account too.",
+    stack: "Python · FastAPI · React · TypeScript · Swift · SQLite · IBKR · Claude",
+    status: "PAPER TRADING",
+    statusTone: "amber",
     started: "21/10/25",
-    updated: "26/07/26",
-    githubUrl: "https://github.com/HoutanGh/my-trading-platform",
-    hasGithub: true,
+    updated: "25/12/26",
+    githubUrl: null,
+    hasGithub: false,
     hasSite: false,
   },
   {
