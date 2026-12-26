@@ -19,16 +19,16 @@ export const projects = [
   {
     id: "kanhwa",
     title: "Kanhwa",
-    short: "Comics in a native iPhone reader, translated on the phone.",
+    short: "Manga, manhwa and manhua, translated on the page.",
     overview:
-      "An iPhone app that turns the comics people already read into saved chapters in a clean native reader, with the text in every page translated on the phone. Chapters come from a link, a Safari page, or pictures from Photos or Files. It translates Korean into English, Spanish, Dutch, French, German, Italian and Portuguese, and Spanish into English. Version 1.0 has been submitted to the App Store and runs on TestFlight.",
+      "An iPhone app that translates manga, manhwa and manhua, lettering the translation back onto the page in place of the original. It takes a link, a Safari page or pictures from the phone, reads Korean, Japanese, Chinese and Spanish, and translates into 11 languages. The first chapters are free; Pro translates on the phone, and Pro+ uses a larger AI model in the cloud. Version 1.0 is waiting for App Store review.",
     contribution:
-      "Everything runs on device with Apple Vision and Apple Translation, with no backend and no third-party dependencies. Downloads and translation run in queues that pause, survive relaunches and feed each other, so reading never waits for translation. The hard parts have been replacing speech-bubble text while preserving the artwork, and keeping translation light on memory and storage for older iPhones. Before submission I ran dedicated passes on translation quality, failure paths, security and App Store rules.",
-    stack: "Swift · SwiftUI · WebKit · Vision · Apple Translation · Safari extension",
-    status: "IN PROGRESS",
+      "On-device models find the text on each page and repaint the art where lettering sat on the drawing. I added the cloud option after testing several AI models against Apple's translator: one that sees the whole page made far fewer mistakes. It runs through a small relay I built on Cloudflare, which checks that requests come from the real app, caps spending and stores no pages. When it can't be reached, Apple's translation takes over.",
+    stack: "Swift · SwiftUI · Core ML · Vision · Apple Translation · StoreKit · Cloudflare Workers · DeepSeek",
+    status: "IN APP REVIEW",
     statusTone: "amber",
     started: "07/09/26",
-    updated: "09/11/26",
+    updated: "25/12/26",
     githubUrl: null,
     hasGithub: false,
     hasSite: false,
