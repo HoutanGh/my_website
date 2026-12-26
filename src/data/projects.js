@@ -8,8 +8,8 @@ export const projects = [
     contribution:
       "The first version had grown to 110,000 lines of Python. I listed its 637 behaviours, redesigned it around how the broker actually behaves, and replaced it with an engine a fifth of the size. The engine compares the orders that should be at the broker with the ones that are and corrects only the difference, so it recovers after a restart or a lost connection. All 70 test scenarios pass against a simulated broker, and most have now passed on a paper account too.",
     stack: "Python · FastAPI · React · TypeScript · Swift · SQLite · IBKR · Claude",
-    status: "PAPER TRADING",
-    statusTone: "amber",
+    status: "LIVE · BUILDING",
+    statusTone: "green",
     started: "21/10/25",
     updated: "25/12/26",
     githubUrl: null,
@@ -25,7 +25,7 @@ export const projects = [
     contribution:
       "On-device models find the text on each page and repaint the art where lettering sat on the drawing. I added the cloud option after testing several AI models against Apple's translator: one that sees the whole page made far fewer mistakes. It runs through a small relay I built on Cloudflare, which checks that requests come from the real app, caps spending and stores no pages. When it can't be reached, Apple's translation takes over.",
     stack: "Swift · SwiftUI · Core ML · Vision · Apple Translation · StoreKit · Cloudflare Workers · DeepSeek",
-    status: "IN APP REVIEW",
+    status: "BUILT · IN REVIEW",
     statusTone: "amber",
     started: "07/09/26",
     updated: "25/12/26",
